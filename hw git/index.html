@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин ноутбуков</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">LaptopStore</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Лучшие ноутбуки премиум-класса</h1>
+            <p>Высокая производительность, стильный дизайн, надёжность</p>
+            <a href="#catalog" class="btn">Посмотреть каталог</a>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <h2>Наши ноутбуки</h2>
+        <div class="products">
+            <div class="product">
+                <img src="./images/image.png" alt="Ноутбук 1">
+                <h3>Ноутбук A</h3>
+                <p>Intel i7, 16GB RAM, 512GB SSD</p>
+                <span class="price">1200$</span>
+                <button>Купить</button>
+            </div>
+            <div class="product">
+                <img src="./images/image copy.png" alt="Ноутбук 2">
+                <h3>Ноутбук B</h3>
+                <p>AMD Ryzen 7, 16GB RAM, 1TB SSD</p>
+                <span class="price">1300$</span>
+                <button>Купить</button>
+            </div>
+            <div class="product">
+                <img src="./images/image copy 2.png" alt="Ноутбук 3">
+                <h3>Ноутбук C</h3>
+                <p>Intel i9, 32GB RAM, 1TB SSD</p>
+                <span class="price">2000$</span>
+                <button>Купить</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>О нас</h2>
+        <p>Мы предлагаем только премиальные ноутбуки от лучших брендов. Наша цель — ваш комфорт и высокая производительность.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Свяжитесь с нами</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="email" name="email" placeholder="Ваш email" required>
+            <textarea name="message" placeholder="Сообщение" required></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LaptopStore. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
